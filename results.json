@@ -1,0 +1,84 @@
+{
+  "results": {
+    "data": {
+      "splits": [
+        128,
+        16,
+        16
+      ],
+      "means": [
+        {
+          "chars": 32.325,
+          "bytes": 32.325
+        },
+        {
+          "chars": 3.0,
+          "bytes": 3.0
+        },
+        {
+          "chars": 2.0,
+          "bytes": 2.0
+        }
+      ]
+    },
+    "base": {
+      "pair_seconds": 0.0008169687498593703,
+      "accuracy": 0.0,
+      "chosen": -21.797693252563477,
+      "rejected": -16.46051788330078,
+      "margin": -5.337175369262695,
+      "reward": 0.0,
+      "loss": 0.6931471824645996,
+      "chosen_nll": 5.449422836303711,
+      "longer_win": 0.0,
+      "normalized_accuracy": 1.0
+    },
+    "fresh_seconds": 0.14094329997897148,
+    "cached_seconds": 0.001168500049971044,
+    "sft": {
+      "training_seconds": 1.0553578999824822,
+      "pair_seconds": 0.000415831251302734,
+      "accuracy": 1.0,
+      "chosen": -4.543169021606445,
+      "rejected": -15.553010940551758,
+      "margin": 11.009841918945312,
+      "reward": 1.6347018480300903,
+      "loss": 0.17843380570411682,
+      "chosen_nll": 1.1357922554016113,
+      "longer_win": 1.0,
+      "normalized_accuracy": 1.0
+    },
+    "small": {
+      "training_seconds": 0.4459080999949947,
+      "pair_seconds": 0.0004372875046101399,
+      "accuracy": 1.0,
+      "chosen": -8.022486686706543,
+      "rejected": -27.87564468383789,
+      "margin": 19.853157997131348,
+      "reward": 2.519033670425415,
+      "loss": 0.07774350047111511,
+      "chosen_nll": 2.0056216716766357,
+      "longer_win": 1.0,
+      "normalized_accuracy": 1.0
+    },
+    "large": {
+      "training_seconds": 0.48559050005860627,
+      "pair_seconds": 0.000391487505112309,
+      "accuracy": 1.0,
+      "chosen": -13.643339157104492,
+      "rejected": -22.157367706298828,
+      "margin": 8.514028549194336,
+      "reward": 6.925601482391357,
+      "loss": 0.0010878467001020908,
+      "chosen_nll": 3.410835027694702,
+      "longer_win": 1.0,
+      "normalized_accuracy": 1.0
+    }
+  },
+  "seconds": 2.9142396999523044,
+  "python": "3.12.9",
+  "torch": "2.14.1+cu126",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "peak_process_bytes": 1766912000,
+  "peak_cuda_allocated_bytes": 36472320
+}
